@@ -1,0 +1,14 @@
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated audio output
+output/
+
+# Claude Code
+.claude/
